@@ -1,1 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Okey Arena — 4 Kişilik Masa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">Okey Arena</div>
+      <div class="room-controls">
+        <input id="playerName" type="text" maxlength="14" placeholder="Adın (ör. Önder)" />
+        <input id="roomCode" type="text" maxlength="10" placeholder="Oda Kodu (ör. MASA1)" />
+        <button id="createRoomBtn" type="button">Oda Kur</button>
+        <button id="joinRoomBtn" type="button">Odaya Gir</button>
+        <button id="addBotBtn" type="button">+ Bot Ekle</button>
+      </div>
+      <div id="statusBadge" class="status">Bağlantı bekleniyor</div>
+    </header>
 
+    <main class="table-wrap">
+      <canvas id="tableCanvas" width="1100" height="680"></canvas>
+    </main>
+
+    <footer class="actions">
+      <button id="drawDeckBtn" type="button">Desteden Çek</button>
+      <button id="drawDiscardBtn" type="button">Yerden Al</button>
+      <button id="discardSelectedBtn" type="button">Seçili Taşı At</button>
+      <button id="sortBtn" type="button">Taşları Sırala</button>
+      <button id="newDealBtn" type="button">Yeni El Dağıt</button>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
