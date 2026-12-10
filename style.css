@@ -1,1 +1,105 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
 
+body {
+  background: #0d1b16;
+  color: #f3f7f4;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+}
+
+.app {
+  width: 100%;
+  max-width: 1160px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topbar {
+  background: #142922;
+  border: 1px solid #264c3f;
+  border-radius: 12px;
+  padding: 10px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #ffd166;
+}
+
+.room-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+input {
+  background: #0c1814;
+  color: #fff;
+  border: 1px solid #356655;
+  border-radius: 8px;
+  padding: 6px 10px;
+  width: 145px;
+}
+
+button {
+  background: #1f6f54;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+button:hover {
+  background: #288a69;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.status {
+  font-size: 0.85rem;
+  color: #a7d7c5;
+}
+
+.table-wrap {
+  background: #09120f;
+  border-radius: 16px;
+  padding: 8px;
+  border: 2px solid #23473a;
+}
+
+#tableCanvas {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1100 / 680;
+  display: block;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
